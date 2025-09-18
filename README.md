@@ -1,1 +1,1 @@
-# trinath-adabala.github.io
+# Hi there, I'm Trinath 👋
